@@ -1,0 +1,25 @@
+.page {
+  padding: 32px 24px;
+  min-height: calc(100vh - 64px);
+  background: #0a0a1a;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 560px;
+  background: #0f0f23 !important;
+  border: 1px solid #2a2a3e !important;
+  border-radius: 12px !important;
+  height: fit-content;
+}
+
+.title {
+  color: #e0e0e0 !important;
+  margin-bottom: 24px !important;
+}
+
+.label {
+  color: #a0a0b4 !important;
+}

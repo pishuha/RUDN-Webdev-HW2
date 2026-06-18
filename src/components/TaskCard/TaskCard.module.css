@@ -1,0 +1,32 @@
+.card {
+  margin-bottom: 10px;
+  border-radius: 8px !important;
+  border: 1px solid #2a2a3e !important;
+  background: #16213e !important;
+  transition: box-shadow 0.2s, border-color 0.2s;
+  cursor: pointer;
+}
+
+.card:hover {
+  border-color: #7c6af7 !important;
+  box-shadow: 0 2px 12px rgba(124, 106, 247, 0.2) !important;
+}
+
+.cardId {
+  font-size: 12px;
+  color: #7c6af7;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: monospace;
+}
+
+.cardId:hover {
+  text-decoration: underline;
+}
+
+.cardTitle {
+  font-size: 14px;
+  color: #c8c8d4;
+  margin-top: 4px;
+  line-height: 1.4;
+}
